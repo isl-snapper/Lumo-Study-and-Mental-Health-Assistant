@@ -61,11 +61,3 @@ lib/              Gemini, course, browser storage, and scoring helpers
 ## Data and privacy
 
 Mood entries, notes, chat history, and study progress are stored in the browser's local storage. AI requests send the information needed for the selected feature to the configured Gemini API. Avoid entering sensitive personal information, especially in wellbeing check-ins. Clearing this browser's site data removes locally stored entries.
-
-## Deploy
-
-Deploy on a Node.js host that supports Next.js (for example, Vercel). Configure `GEMINI_API_KEY` in the host's environment settings before deploying. Keep the key server-side and out of source control.
-
-## License
-
-No license has been added yet. All rights are reserved unless the author adds a license; contact the author before reusing this project.
