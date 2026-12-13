@@ -1,0 +1,127 @@
+Week 1
+
+Lecture 1: Introduction to Computer Programming, Course Outline and Objectives
+
+Lecture 2: Overview of IDEs
+
+Lecture 3: Basic structure of a C++ Program
+
+Week 2
+
+Lecture 4: Variables, data types, and basic input/output
+
+Lecture 5: Arithmetic operators including Modulo operator
+
+Lecture 6: Arithmetic expressions / statements and precedence
+
+Week 3
+
+Lecture 7: Algorithms, Flow chart, and Pseudocode
+
+Lecture 8: Introduction to Control Structures-Decision Making
+
+Lecture 9: Selection Structures (if-else, else-if, switch, ternary operator)
+
+Week 4
+
+Lecture 10: Repetition Structures (while loop)
+
+Lecture 11: Repetition Structures (do-while)
+
+Lecture 12: Repetition Structures (For loop)
+
+Week 5
+
+Lecture 13: Nested Loops
+
+Lecture 14: Break and Continue statements
+
+Lecture 15: Switch Statement
+
+Week 6
+
+Lecture 16: Introduction to Functions - Modular & Procedural Programming
+
+Lecture 17: User Defined vs Library Functions
+
+Lecture 18: Function Definitions & Use
+
+Week 7
+
+Lecture 19: Function Prototype (Return value and Parameters)
+
+Lecture 20: Scope of Variables – Local vs Global variables
+
+Lecture 21: Function Calls (By Value and By Reference)
+
+Week 8
+
+Revision with activities based learning
+
+Week 9
+
+Mid-Semester Break
+
+Week 10
+
+Lecture 25: Introduction to Arrays
+
+Lecture 26: Using Arrays (Indexing and Accessing Individual Elements)
+
+Lecture 27: Searching & sorting & Arrays
+
+Week 11
+
+Lecture 28: Recursion
+
+Lecture 29: Recursion
+
+Lecture 30: Recursion
+
+Week 12
+
+Lecture 31: Multidimensional Arrays
+
+Lecture 32: Matrix algebra using 2-D Arrays
+
+Lecture 33: Character Arrays and Strings
+
+Week 13
+
+Lecture 34: Text Processing with built-in libraries-I
+
+Lecture 35: Text Processing with built-in libraries-II
+
+Lecture 36: Enums
+
+Week 14
+
+Lecture 37: Introduction to Pointers: variable definitions, initialization, and operators
+
+Lecture 38: Pointer Arithmetic
+
+Lecture 39: Dynamic Memory Allocation (Heap Memory vs. Stack Memory)
+
+Week 15
+
+Lecture 40: Relationship between Pointers and Arrays
+
+Lecture 41: Structures-I
+
+Lecture 42: Structures -II
+
+Week 16
+
+Lecture 43: Basic File Handling
+
+Lecture 44: Reading from a File
+
+Lecture 45: Writing from a File
+
+Week 17
+
+Project Presentations and Viva
+
+Week 18
+
+End Semester Break

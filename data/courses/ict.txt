@@ -1,0 +1,71 @@
+Week 1
+
+Introduction to ICT: Evolution, Concepts, and Impact on Society
+
+Week 2
+
+Computing Fundamentals: Hardware, Software, Operating Systems, and Networks
+
+Week 3
+
+Mathematical Foundations for Computing: Logic, Sets, Boolean Algebra, Number Systems
+
+Week 4
+
+Problem Solving with Algorithms and Flowcharts
+
+Week 5
+
+Programming Concepts: Variables, Control Structures, Functions, and Data Structures
+
+Week 6
+
+Version Control Systems (Git/GitHub) and Collaborative Software Development
+
+Week 7
+
+Data Stores (Intro to databases)
+
+Week 8
+
+Data Stores (NoSQL)
+
+Week 9
+
+Mid-Semester Exam
+
+Week 10
+
+Networks and Internet
+
+Week 11
+
+Web applications
+
+Week 12
+
+Data Analytics: Concepts, Tools, and Applications in ICT
+
+Week 13
+
+Artificial Intelligence and Machine Learning Applications
+
+Week 14
+
+Cybersecurity Fundamentals: Risks, Threats, and Safeguards
+
+Week 15
+
+Advanced Topics (Internet of Things, Cloud Computing, Gen AI)
+
+Week 16
+
+Case Studies & Student Presentations: ICT in Healthcare, Business, and Governance
+
+Week 17
+
+Buffer/Revision Week
+
+Week 18
+
+End Semester Exam

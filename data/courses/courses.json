@@ -1,0 +1,7 @@
+[
+  { "id": "focp", "name": "Fundamentals of Computer Programming", "file": "focp.txt" },
+  { "id": "calculus", "name": "Calculus", "file": "calculus.txt" },
+  { "id": "ds", "name": "Discrete Structures", "file": "ds.txt" },
+  { "id": "ict", "name": "Introduction to Information and Communication Technology", "file": "ict.txt" },
+  { "id": "qr", "name": "Quantitative Reasoning", "file": "qr.txt" }
+]

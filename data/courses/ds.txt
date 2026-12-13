@@ -1,0 +1,91 @@
+Week 1
+
+Course overview
+Introduction to Discrete Structures; Basic Set Concepts
+Set Operations: Union, Intersection, Difference, Complement
+Venn Diagrams; Set Identities (Commutative, Associative, Distributive)
+Cardinality of Finite Sets and infinite sets
+
+Week 2
+
+Inclusion-Exclusion Principle
+Cartesian Products
+Introduction to matrices and graphs, digraphs, bipartite
+Relations on finite and infinite Sets, Cartesian Product, Binary Relations, and examples
+
+Week 3
+
+Relations on a finite Set, Reflexive, Irreflexive, Symmetric, A-symmetric
+Anti-Symmetric, Transitive relations
+Representation of relations, Operations of relations
+
+Week 4
+
+Relations on an infinite Set
+Equivalence relations and Equivalence classes, Relations induced by equivalence classes.
+
+Week 5
+
+Partial order relations, Hasse's Diagram, Minimal/Maximal elements
+Minimum/maximum elements, n-ary relations
+
+Week 6
+
+Applications to relational databases
+Functions: As a binary relation, Domain range of a function, composition of function, Image of a set, Injection, Surjection, bijection, inverse of a function
+
+Week 7
+
+Ceiling and Floor Functions; Factorial and Exponential Functions
+Sequences and recursive sequences, Recurrence Relations: Formulation, Fibonacci Sequence, Solving Linear Recurrence Relations
+
+Week 8
+
+Applications of recurrence relations; Tower of Hanoi
+Introduction to Graphs and graph models
+Graph Terminologies: Adjacent, incident, isolated, Adjacency matrix, incidence matrix, walk, trail, path and circuit
+
+Week 9
+
+MIDTERM EXAMINATION
+
+Week 10
+
+Degree of Vertices; Handshake Theorem
+Connectivity
+Euler circuit and trail/path
+
+Week 11
+
+Hamiltonian circuit and path
+Graph Isomorphism
+
+Week 12
+
+Shortest path problem; Dijkstra's Algorithm
+Planar Graphs, Graph Coloring
+
+Week 13
+
+Graph Algorithms: Breadth-First Search (BFS) and Depth-First Search (DFS)
+
+Week 14
+
+Trees: Definitions, Properties; Rooted Trees; Binary Trees
+Tree Traversal Algorithms: Preorder, Inorder, Postorder
+
+Week 15
+
+Spanning Trees; Minimum Spanning Tree (Prim's and Kruskal's Algorithms)
+
+Week 16
+
+Buffer/Revision Week
+
+Week 17
+
+Final Review; Course Summary and Problem Solving
+
+Week 18
+
+End Semester Exam

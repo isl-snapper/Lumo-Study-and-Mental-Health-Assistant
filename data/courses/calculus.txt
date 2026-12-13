@@ -1,0 +1,71 @@
+Week 1
+
+Review of functions and their graphs
+
+Week 2
+
+Limits & continuity, techniques of finding limits
+
+Week 3
+
+Techniques of finding limits and differentiation, Tangent lines
+
+Week 4
+
+Rate of change. Extrema of functions, Rolle's and Mean value theorems
+
+Week 5
+
+Concavity of a function.
+
+Week 6
+
+Indeterminate forms and L Hospital rule
+
+Week 7
+
+Riemann sum, definite integrals and properties of integrals. Solid of Revolution.
+
+Week 8
+
+volume of solids of revolution by Cylindrical shell & Cross section methods
+
+Week 9
+
+Mid-Semester Break
+
+Week 10
+
+Arc length, surface of revolution, Center of mass
+
+Week 11
+
+Trigonometric and Improper Integrals
+
+Week 12
+
+Convergence and divergence of sequences and series
+
+Week 13
+
+Convergence and divergence of series, positive term series, integral test
+
+Week 14
+
+Basic comparison test, limit comparison test, the ratio and root tests,
+
+Week 15
+
+Alternating series, absolute and conditional convergence
+
+Week 16
+
+Power series, Maclaurin and Taylor series
+
+Week 17
+
+Review of vectors, scalars and vector products. Three-dimensional coordinate system and equation of straight line and plane
+
+Week 18
+
+End Semester Break

@@ -1,0 +1,107 @@
+Week 1
+
+Course overview
+
+Introduction to Propositional Logic Propositions, logical connectives (¬, ∧, ∨, ⊕).
+
+logical connectives (→). Several forms of conditional statements (converse, inverse and contrapositive)
+
+logical connectives (↔)
+
+Week 2
+
+Applications of Propositional Logic:
+
+Translating English sentences to symbolic logic, System specifications, logic puzzles. Logic circuits
+
+Propositional Equivalences by using Truth tables, logical equivalences and identities (De Morgan's laws, etc.), Tautology and Contradiction
+
+Week 3
+
+Proving propositional Equivalences by using identities. Negation of conditional statements and its applications in logical circuits.
+
+Quiz 1
+
+Introduction to argument form, validity of argument form using the truth table.
+
+Week 4
+
+Rules of Inference: validity of argument form by using rules of inference, converse error, inverse error and applications.
+
+Introduction to first order logic.
+
+Introduction to Predicates.
+
+Quiz 2
+
+Week 5
+
+Predicates and Quantifiers:
+
+universal quantifier (∀), existential quantifier (∃), Universal conditional statements and their negation, translation/expression formal to informal language.
+
+Further examples of Predicates and Quantifiers, Universal/Essential instantiation and generalization.
+
+Week 6
+
+Multiple Quantified statements, Negation of Quantified statements, conversion from informal to formal. Introduction to Proofs: Direct proofs, proof by contraposition. Proof Methods and Strategy: Proof by contradiction, disproving with counterexamples.
+
+Quiz 3
+
+Week 7
+
+Introduction to Proofs: Vacuous and trivial proofs, proof of equivalences, Exhaustive Proofs and Proof by cases.
+
+Sequences, Summation Notation, Product Notation, Mathematical Induction: Divisibility proofs, inductive definitions. Summation identities, inequalities.
+
+Week 8
+
+Pigeonhole principle
+
+Generalized Pigeonhole Principle and applications Introduction to Algorithms: Optimization Algorithm
+
+Week 9
+
+Mid-Term Examination
+
+Week 10
+
+Algorithm (contd): searching and sorting
+
+Week 11
+
+Divisibility and Modular Arithmetic:
+
+Division algorithm, quotient, remainder, mod of n. Congruences, properties.
+
+Quiz 4
+
+Week 12
+
+Integer Representations & Algorithms: Binary, octal, hexadecimal representation. Cryptography: Introduction to cryptography, classical ciphers (Caesar cipher).
+
+Week 13
+
+Boolean Functions: Introduction to Boolean algebra, Logic Gates (cont.): Translating Boolean expressions to circuits. Logic Gates: Basic gates (AND, OR, NOT, NAND, NOR, XOR), circuits. Boolean functions, identities. Boolean Functions (cont.): Simplification using algebraic laws.
+
+Quiz 5
+
+Week 14
+
+Representing Boolean Functions: Disjunctive Normal Form (SOP), Conjunctive Normal Form (POS). Minimization of Circuits: Karnaugh Maps (K-maps) - 2 and 3 variables.
+
+Week 15
+
+Minimization of Circuits (cont.): K-maps- 4 variables. Quiz 6
+
+Week 16
+
+Revision
+
+Week 17
+
+Buffer/Revision Week
+
+Week 18
+
+End Semester Exam
